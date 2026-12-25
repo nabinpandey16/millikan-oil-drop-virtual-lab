@@ -1,0 +1,67 @@
+\documentclass[11pt]{article}
+\usepackage{amsmath}
+\usepackage[margin=1in]{geometry}
+\title{Millikan Oil Drop Virtual Lab --- Equations}
+\author{Nabin Pandey}
+\begin{document}
+\maketitle
+\paragraph{field}
+\[
+E=\frac{V}{d}
+\]
+
+\paragraph{buoyancy}
+\[
+W_{\mathrm{eff}}=\frac{4}{3}\pi a^3(\rho_{\mathrm{oil}}-\rho_{\mathrm{air}})g
+\]
+
+\paragraph{drag}
+\[
+C_c=1+\frac{b}{Pa},\qquad \zeta=\frac{6\pi\eta a}{C_c}
+\]
+
+\paragraph{fall}
+\[
+v_f=\frac{L}{t_f},\quad W_{\mathrm{eff}}=\zeta v_f
+\]
+
+\paragraph{radius}
+\[
+a=\frac{\sqrt{(b/P)^2+\frac{18\eta v_f}{\Delta\rho g}}-b/P}{2}
+\]
+
+\paragraph{rise}
+\[
+v_r=\frac{L}{t_r},\quad |q|\frac{|V|}{d}=W_{\mathrm{eff}}+\zeta v_r
+\]
+
+\paragraph{charge}
+\[
+\boxed{|q|=\frac{6\pi\eta a d}{C_c|V|}(v_f+v_r)}
+\]
+
+\paragraph{balance}
+\[
+|q|=\frac{W_{\mathrm{eff}}d}{|V_{\mathrm{bal}}|}
+\]
+
+\paragraph{diffusion}
+\[
+D_B=\frac{k_B T}{\zeta},\qquad \sigma_y=\sqrt{2D_B\Delta t}
+\]
+
+\paragraph{quant}
+\[
+|q_i|\approx n_i e,\quad \hat e=\frac{\sum_i n_i|q_i|}{\sum_i n_i^2}
+\]
+
+\paragraph{unc}
+\[
+\sigma_q^2\simeq\sum_j\left(\frac{\partial q}{\partial x_j}\right)^2\sigma_{x_j}^2
+\]
+
+\paragraph{mass}
+\[
+m_e=\frac{e}{|e/m_e|}
+\]
+\end{document}
